@@ -21,6 +21,8 @@ st.caption(
     "Synthetic data only. Not investment advice."
 )
 
+st.markdown("[GitHub Repository](https://github.com/peterchen1457/quantmind-agent-demo)")
+
 with st.sidebar:
     st.header("Simulation settings")
     tickers = st.slider("Number of synthetic stocks", min_value=20, max_value=120, value=50, step=10)
